@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-google-shopping-feed",
+  "description": "Publish fully compliant Google Merchant Center feeds with automated scheduling. Map Magento attributes to Google product schema using presets or custom rules. Produce supplemental feeds for promotions, sale pricing, and inventory. Validate feed output with warnings before pushing to Merchant Center. Automate uploads via SFTP, Content API, or downloadable URLs. Fully compatible with Magento 2.4.x Open Source and Adobe Commerce. Need feed setup or ongoing support? See our Magento development services, Magento maintenance services, and Magento hosting solutions.",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/google-shopping-feed",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/google-shopping-feed",
+    "source": "https://github.com/Toweringmedia-extensions/module-google-shopping-feed"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
